@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StrideX | Step Different. Move Bold.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'sans-serif'],
+              'display': ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              'brand-gold': '#D4AF37',
+              'brand-dark': '#111111',
+              'brand-light': '#F5F5F5',
+            },
+            animation: {
+              'glow-trail': 'glow-trail 4s linear infinite',
+              'slide-in': 'slide-in 0.5s ease-out forwards',
+              'slide-out': 'slide-out 0.5s ease-out forwards',
+              'fade-in': 'fade-in 0.5s ease-in-out forwards',
+            },
+            keyframes: {
+              'glow-trail': {
+                '0%': { boxShadow: '0 0 5px #D4AF37, 0 0 10px #D4AF37, 0 0 20px #D4AF37' },
+                '50%': { boxShadow: '0 0 20px #D4AF37, 0 0 30px #D4AF37, 0 0 40px #D4AF37' },
+                '100%': { boxShadow: '0 0 5px #D4AF37, 0 0 10px #D4AF37, 0 0 20px #D4AF37' },
+              },
+              'slide-in': {
+                'from': { transform: 'translateX(100%)' },
+                'to': { transform: 'translateX(0)' },
+              },
+              'slide-out': {
+                'from': { transform: 'translateX(0)' },
+                'to': { transform: 'translateX(100%)' },
+              },
+              'fade-in': {
+                'from': { opacity: 0 },
+                'to': { opacity: 1 },
+              },
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background-color: #000;
+        color: #fff;
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
